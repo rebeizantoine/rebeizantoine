@@ -1,9 +1,16 @@
 # Antoine Rebeiz
 
-Full-stack engineer working with TypeScript, Node.js and React. I build web
-products end to end, and add AI features that show where their answers come from.
+Software developer focused on backend systems and AI applications. I build APIs,
+retrieval pipelines and the web products around them.
 
-AWS Certified Cloud Practitioner and AWS Certified AI Practitioner.
+[Portfolio](https://antoinerebeiz.site) ·
+[LinkedIn](https://www.linkedin.com/in/antoine-rebeiz/) ·
+AWS Certified Cloud Practitioner and AI Practitioner
+
+## Experience
+
+- **Jobright.ai, full-stack web developer:** built a platform that matches CVs to jobs with semantic search, embeddings and language models, including resume ingestion, candidate ranking and more than 10 REST endpoints
+- **Nexus IT Solutions, software developer:** built backend APIs, database features and frontend components for a production business application, and supported its deployments
 
 ## Selected work
 
@@ -45,13 +52,9 @@ Next.js, TypeScript, Tailwind CSS ·
 
 | Area | Tools |
 |---|---|
-| Languages | TypeScript, JavaScript |
+| Languages | TypeScript, JavaScript, Python, C# |
+| Backend | Node.js, Express, FastAPI, ASP.NET Core, REST, OpenAPI |
+| AI | Retrieval-augmented generation, embeddings, OpenAI SDK, Google ADK |
+| Data | PostgreSQL, MongoDB, SQL Server, MySQL, Prisma, Drizzle |
 | Frontend | React, Next.js, Angular, React Native (Expo), Tailwind CSS |
-| Backend | Node.js, Express, REST, OpenAPI, Prisma, Drizzle |
-| Data | MongoDB, PostgreSQL, MySQL |
-| AI | Retrieval-augmented generation, embeddings, OpenAI API |
-| Services | AWS, Stripe, Clerk, Render, Vercel |
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/antoine-rebeiz/)
+| Cloud and services | AWS, Linux, GitHub Actions, Stripe |
