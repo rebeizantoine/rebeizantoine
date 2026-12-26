@@ -1,69 +1,60 @@
 # Antoine Rebeiz
 
-Software Developer focused on Backend & AI Applications.
+Software developer focused on backend systems and AI applications. I build APIs,
+retrieval pipelines and the web products around them.
 
-## 🚀 What I Build
+[Portfolio](https://antoinerebeiz.site) ·
+[LinkedIn](https://www.linkedin.com/in/antoine-rebeiz/) ·
+AWS Certified Cloud Practitioner and AI Practitioner
 
-- AI-powered applications using RAG, LLMs, embeddings, and document processing
-- Backend systems and REST APIs using Node.js, Express.js, and TypeScript
-- Full-stack SaaS applications with authentication, subscriptions, and payments
-- Cloud-based applications using AWS and modern deployment workflows
+## Experience
 
-## 🧠 Featured Projects
+- **Jobright.ai, full-stack web developer:** built a platform that matches CVs to jobs with semantic search, embeddings and language models, including resume ingestion, candidate ranking and more than 10 REST endpoints
+- **Nexus IT Solutions, software developer:** built backend APIs, database features and frontend components for a production business application, and supported its deployments
 
-### PromptSphere
-AI SaaS platform integrating multiple LLMs for Q&A, document generation, and natural-language CSV analysis.
-
-- Multi-LLM integration
-- AI-powered document and email generation
-- Natural-language CSV analysis
-- Coding challenge generation
-- React, Node.js, Express.js, MongoDB, TypeScript
+## Selected work
 
 ### DocuMind
-AI-powered document Q&A application using RAG and semantic search.
 
-- Document ingestion and processing
-- Semantic search and retrieval
-- Grounded AI responses
-- RAG-based architecture
+Ask questions about your own PDF and text files, and get answers with the
+passages they were based on. The API splits each document into chunks, embeds
+them, ranks them against the question, and reports the cost of every answer.
 
-### JDDesigns
-Full-stack MERN e-commerce platform for custom metal design products.
+Next.js, TypeScript, Express, MongoDB, OpenAI ·
+[Live](https://documind-line.onrender.com/) ·
+[Backend](https://github.com/rebeizantoine/documind-backend) ·
+[Frontend](https://github.com/rebeizantoine/documind)
 
-- Authentication and CRUD functionality
-- Stripe payment integration
-- Admin dashboard
-- Media handling
-- React, Node.js, Express.js, MongoDB
+### JobBlitz
 
-### Bridging Brushes
-Full-stack platform connecting artists with collectors.
+A career profile you edit once and export as a PDF resume, on the web and on
+mobile. Both apps share one API, with a client and validation generated from its
+OpenAPI specification.
 
-- Artist profiles and artwork collections
-- Dynamic content management
-- Artwork browsing and exhibitions
-- React, Node.js, Express.js, MongoDB
+React, Expo, TypeScript, Express, PostgreSQL, Drizzle, Zod ·
+[Code](https://github.com/rebeizantoine/jobbliz-frontend)
 
-## ⚙️ Tech Stack
+### PromptSphere
 
-**Languages:** JavaScript · TypeScript · Python · C#
+Put one question to several language models, ask questions about a CSV file,
+generate documents and draft emails.
 
-**Backend:** Node.js · Express.js · ASP.NET Core · FastAPI · REST APIs
+Next.js, TypeScript, Tailwind CSS ·
+[Live](https://promptsphere.onrender.com) ·
+[Frontend](https://github.com/rebeizantoine/promptsphere)
 
-**Frontend:** React.js · Next.js · HTML5 · CSS3 · Tailwind CSS
+### Client work
 
-**Databases:** PostgreSQL · MySQL · SQL Server · MongoDB
+- **[JDDesigns](https://github.com/rebeizantoine/jddesigns-ecommerce-platform):** online store for custom steel products, with a cart, checkout and admin area
+- **[Bridging Brushes](https://github.com/rebeizantoine/bridging-brushes-web):** website for artists, their collections and exhibitions
 
-**AI:** RAG · LLM APIs · OpenAI SDK · Google ADK
+## Tools I use
 
-**Cloud & Tools:** AWS · Git · GitHub · Linux
-
-## 🎯 Current Focus
-
-Building scalable backend systems and AI-powered applications, with a focus on RAG, LLM integrations, system design, and cloud development.
-
-## 📫 Connect
-
-- LinkedIn: https://linkedin.com/in/antoine-rebeiz
-- Portfolio: https://antoineportfolio.site
+| Area | Tools |
+|---|---|
+| Languages | TypeScript, JavaScript, Python, C# |
+| Backend | Node.js, Express, FastAPI, ASP.NET Core, REST, OpenAPI |
+| AI | Retrieval-augmented generation, embeddings, OpenAI SDK, Google ADK |
+| Data | PostgreSQL, MongoDB, SQL Server, MySQL, Prisma, Drizzle |
+| Frontend | React, Next.js, Angular, React Native (Expo), Tailwind CSS |
+| Cloud and services | AWS, Linux, GitHub Actions, Stripe |
