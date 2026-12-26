@@ -1,69 +1,57 @@
 # Antoine Rebeiz
 
-Software Developer focused on Backend & AI Applications.
+Full-stack engineer working with TypeScript, Node.js and React. I build web
+products end to end, and add AI features that show where their answers come from.
 
-## 🚀 What I Build
+AWS Certified Cloud Practitioner and AWS Certified AI Practitioner.
 
-- AI-powered applications using RAG, LLMs, embeddings, and document processing
-- Backend systems and REST APIs using Node.js, Express.js, and TypeScript
-- Full-stack SaaS applications with authentication, subscriptions, and payments
-- Cloud-based applications using AWS and modern deployment workflows
-
-## 🧠 Featured Projects
-
-### PromptSphere
-AI SaaS platform integrating multiple LLMs for Q&A, document generation, and natural-language CSV analysis.
-
-- Multi-LLM integration
-- AI-powered document and email generation
-- Natural-language CSV analysis
-- Coding challenge generation
-- React, Node.js, Express.js, MongoDB, TypeScript
+## Selected work
 
 ### DocuMind
-AI-powered document Q&A application using RAG and semantic search.
 
-- Document ingestion and processing
-- Semantic search and retrieval
-- Grounded AI responses
-- RAG-based architecture
+Ask questions about your own PDF and text files, and get answers with the
+passages they were based on. The API splits each document into chunks, embeds
+them, ranks them against the question, and reports the cost of every answer.
 
-### JDDesigns
-Full-stack MERN e-commerce platform for custom metal design products.
+Next.js, TypeScript, Express, MongoDB, OpenAI ·
+[Live](https://documind-line.onrender.com/) ·
+[Backend](https://github.com/rebeizantoine/documind-backend) ·
+[Frontend](https://github.com/rebeizantoine/documind)
 
-- Authentication and CRUD functionality
-- Stripe payment integration
-- Admin dashboard
-- Media handling
-- React, Node.js, Express.js, MongoDB
+### JobBlitz
 
-### Bridging Brushes
-Full-stack platform connecting artists with collectors.
+A career profile you edit once and export as a PDF resume, on the web and on
+mobile. Both apps share one API, with a client and validation generated from its
+OpenAPI specification.
 
-- Artist profiles and artwork collections
-- Dynamic content management
-- Artwork browsing and exhibitions
-- React, Node.js, Express.js, MongoDB
+React, Expo, TypeScript, Express, PostgreSQL, Drizzle, Zod ·
+[Code](https://github.com/rebeizantoine/jobbliz-frontend)
 
-## ⚙️ Tech Stack
+### PromptSphere
 
-**Languages:** JavaScript · TypeScript · Python · C#
+Put one question to several language models, ask questions about a CSV file,
+generate documents and draft emails.
 
-**Backend:** Node.js · Express.js · ASP.NET Core · FastAPI · REST APIs
+Next.js, TypeScript, Tailwind CSS ·
+[Live](https://promptsphere.onrender.com) ·
+[Frontend](https://github.com/rebeizantoine/promptsphere)
 
-**Frontend:** React.js · Next.js · HTML5 · CSS3 · Tailwind CSS
+### Client work
 
-**Databases:** PostgreSQL · MySQL · SQL Server · MongoDB
+- **[JDDesigns](https://github.com/rebeizantoine/jddesigns-ecommerce-platform):** online store for custom steel products, with a cart, checkout and admin area
+- **[Bridging Brushes](https://github.com/rebeizantoine/bridging-brushes-web):** website for artists, their collections and exhibitions
 
-**AI:** RAG · LLM APIs · OpenAI SDK · Google ADK
+## Tools I use
 
-**Cloud & Tools:** AWS · Git · GitHub · Linux
+| Area | Tools |
+|---|---|
+| Languages | TypeScript, JavaScript |
+| Frontend | React, Next.js, Angular, React Native (Expo), Tailwind CSS |
+| Backend | Node.js, Express, REST, OpenAPI, Prisma, Drizzle |
+| Data | MongoDB, PostgreSQL, MySQL |
+| AI | Retrieval-augmented generation, embeddings, OpenAI API |
+| Services | AWS, Stripe, Clerk, Render, Vercel |
 
-## 🎯 Current Focus
+## Contact
 
-Building scalable backend systems and AI-powered applications, with a focus on RAG, LLM integrations, system design, and cloud development.
-
-## 📫 Connect
-
-- LinkedIn: https://linkedin.com/in/antoine-rebeiz
-- Portfolio: https://antoineportfolio.site
+[LinkedIn](https://www.linkedin.com/in/antoine-rebeiz/)
